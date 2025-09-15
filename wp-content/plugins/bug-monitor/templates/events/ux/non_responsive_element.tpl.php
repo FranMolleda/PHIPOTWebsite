@@ -1,0 +1,1 @@
+<?php esc_html_e('There is an element on your page that appears clickable. Users often click on it, indicating that they expect it to be interactive. You should consider adding a link to this element to enhance user experience and conversion optimization.', 'bug-monitor');?>

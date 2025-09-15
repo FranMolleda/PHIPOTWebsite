@@ -1,0 +1,11 @@
+project:
+  name: "Phi-pot WooCommerce"
+  stack: ["WordPress", "PHP 8+", "Astra", "Spectra", "WooCommerce"]
+do_not:
+  - "No editar plugins de terceros"
+  - "No tocar core de WP ni WooCommerce"
+wordpress:
+  theme:
+    - "Todo el código custom en astra-child o plugin propio"
+  hooks:
+    - "Usar acciones/filtros de WooCommerce para checkout, carrito y PDP"

@@ -1,0 +1,17 @@
+# WordPress core
+/wp-admin/
+/wp-includes/
+/wp-config.php
+*.sql
+
+# Caché y uploads
+wp-content/cache/
+wp-content/uploads/
+wp-content/upgrade/
+
+# Dependencias
+node_modules/
+vendor/
+*.min.js
+*.map
+

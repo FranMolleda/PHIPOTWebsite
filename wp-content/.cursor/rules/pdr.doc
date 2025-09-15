@@ -1,0 +1,96 @@
+1. **La logística y empaquetado dinámico** (dividir pedidos automáticamente en bultos/cajas según reglas).
+2. **Restricciones geográficas** (bloquear acceso desde China con el plugin iQ Block Country).
+
+Aquí te dejo la versión revisada del **PRD de Phi-pot**, integrando lo que dijo el CEO:
+
+---
+
+## 📄 PRD de **Phi-pot** (versión en español)
+
+### 🧭 1. Resumen ejecutivo
+
+**Phi-pot** es un sistema modular de jardinería vertical inspirado en la proporción áurea. Se distribuye tanto en el canal **B2C** (clientes finales urbanos) como en el canal **B2B** (viveros y grandes cadenas como IKEA o Leroy Merlin).
+
+La venta se gestiona a través de **WooCommerce**, con dos almacenes principales:
+
+* **ChinaDivision** (para pedidos internacionales).
+* **SEUR** (para distribución nacional en España/Europa).
+
+Uno de los retos principales es **automatizar el empaquetado**: los pedidos deben dividirse en subpedidos o bultos según reglas de volumen y tipo de producto (ej: cajas de 4 módulos, bases M caben en cajas, bases L no).
+
+---
+
+### 🎯 2. Objetivos del producto
+
+* Ofrecer al consumidor final una forma sencilla de comprar módulos Phi-pot sin tener que preocuparse por configuraciones de paquetes.
+* Optimizar la experiencia de compra evitando tener que crear productos combinados poco prácticos (ej. "5 phi-pots + Base M").
+* Automatizar el proceso logístico en WooCommerce para que **los pedidos se dividan en bultos automáticamente según reglas de empaquetado**.
+* Bloquear accesos web desde regiones no deseadas (ej: China).
+
+---
+
+### 👥 3. Público objetivo
+
+**B2C (cliente final):**
+
+* Urbanitas con poco espacio.
+* Amantes de la jardinería y diseño sostenible.
+* Clientes que compran entre 1 y 12 módulos típicamente.
+
+**B2B (viveros / grandes superficies):**
+
+* Viveros y garden centers.
+* Tiendas de bricolaje, hogar y decoración (ej: Leroy Merlin, IKEA, Bauhaus).
+* Arquitectos/paisajistas que compran en volumen para proyectos.
+
+---
+
+### 🔧 4. Funcionalidades clave
+
+**4.1 E-commerce (WooCommerce)**
+
+* Catálogo con packs o módulos sueltos.
+* Diferenciación de precios para B2C vs. B2B.
+* Integración con Stripe, PayPal y TPV.
+
+**4.2 Logística y empaquetado dinámico**
+
+* Reglas de empaquetado automático:
+
+  * Caja estándar → 4 módulos.
+  * Si un pedido excede 4 módulos → dividir en tantas cajas de 4 como sea posible + el sobrante en caja individual.
+  * Bases M → pueden incluirse en caja de 4 módulos.
+  * Bases L → requieren embalaje separado.
+* Generación automática de **subpedidos o bultos** en WooCommerce para SEUR.
+* Integración con **ChinaDivision OrderFulfillment** para pedidos internacionales.
+
+**4.3 Control de acceso por país**
+
+* Configuración de **iQ Block Country** para bloquear acceso desde China.
+* Validación con IP pública para confirmar que el bloqueo funciona.
+
+**4.4 Panel para administradores**
+
+* Visualizar cómo se ha dividido cada pedido en bultos.
+* Posibilidad de ajustar manualmente la división antes del envío.
+
+---
+
+### 🔌 5. Integraciones
+
+* **WooCommerce**: gestión de productos y pedidos.
+* **SEUR plugin**: logística nacional.
+* **ChinaDivision plugin**: logística internacional.
+* **iQ Block Country**: restricción geográfica.
+* **Custom functions.php**: reglas de empaquetado dinámico.
+
+---
+
+### 📊 6. Métricas de éxito
+
+* % de pedidos correctamente divididos en bultos sin intervención manual.
+* Reducción del tiempo de preparación de pedidos en almacén SEUR.
+* Satisfacción del cliente (menos incidencias de envío).
+* Nº de pedidos bloqueados desde países restringidos (ej: China).
+
+---

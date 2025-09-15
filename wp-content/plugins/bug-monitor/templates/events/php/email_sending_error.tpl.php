@@ -1,0 +1,1 @@
+<?php echo sprintf(esc_html__('%sAn error occurred while sending an email:%s %s', 'bug-monitor'), '<strong>', '</strong>', $data['details']['error']);?><br><br>

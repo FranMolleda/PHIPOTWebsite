@@ -1,0 +1,1 @@
+document.addEventListener("click",function(e){var t;e.target.matches(".bug-monitor-notice .notice-dismiss")&&(t=e.target.parentNode.dataset.id,e=e.target.parentNode.dataset.nonce,fetch(ajaxurl,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({action:"bug_monitor",bmaction:"dismiss-notice",id:t,nonce:e})}))});

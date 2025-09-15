@@ -1,0 +1,2 @@
+<?php esc_html_e('There is a link or button on page, but nothing happened, when it has been clicked. Ensure it is functioning as intended to improve user experience.', 'bug-monitor');?><br><br>
+<?php esc_html_e('When a user clicks this link/button and it operates correctly, it\'s likely handled by JavaScript. If there\'s an issue, this suggests a potential JavaScript error.');?>

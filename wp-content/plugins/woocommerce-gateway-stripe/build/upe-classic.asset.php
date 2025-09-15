@@ -1,0 +1,1 @@
+<?php return array('dependencies' => array('jquery', 'react-dom', 'wp-api-fetch', 'wp-data', 'wp-element', 'wp-hooks', 'wp-i18n', 'wp-polyfill'), 'version' => 'e3feceef85d5913894984ae00148d78e');
